@@ -1,0 +1,1 @@
+export { lazyRemote } from './lazyRemote';

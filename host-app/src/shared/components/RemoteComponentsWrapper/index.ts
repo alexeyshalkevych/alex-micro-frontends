@@ -1,0 +1,1 @@
+export { RemoteComponentsWrapper } from './RemoteComponentWrapper';
